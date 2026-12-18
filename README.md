@@ -1,5 +1,11 @@
 # ToDoPro – Offline-First Productivity App
 
+![Framework](https://img.shields.io/badge/Framework-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Language](https://img.shields.io/badge/Language-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Database](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Architecture](https://img.shields.io/badge/Storage-Offline--First-6A5ACD?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active_Development-orange?style=for-the-badge)
+
 An offline-first productivity application built with Flutter and Dart, bringing task management, notes, and deadline tracking together in one place. ToDoPro focuses on customizable organization and intelligent, time-based urgency evaluation, with local SQLite storage for persistent access without an internet connection.
 
 ## Features
